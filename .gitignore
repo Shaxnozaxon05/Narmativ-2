@@ -1,0 +1,33 @@
+# __pycache__ papkalarini va kompilyatsiya qilingan fayllarni inkor qilish
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual muhit (masalan, venv) ni yuklamaslik
+venv/
+ENV/
+env/
+.venv/
+
+# IDE'lar tomonidan yaratiladigan fayllar
+.vscode/
+.idea/
+
+# OS fayllari
+.DS_Store
+Thumbs.db
+
+# Log fayllar
+*.log
+
+# Mahfiy ma'lumotlar (parollar, API kalitlar bo‘lishi mumkin)
+.env
+
+# SQLite ma'lumotlar bazasi (agar vaqtinchalik test bo‘lsa)
+*.sqlite3
+
+# Jupyter fayllarining checkpoint'lari
+.ipynb_checkpoints/
+
+# Git pull request, merge ma'lumotlari
+*.orig
